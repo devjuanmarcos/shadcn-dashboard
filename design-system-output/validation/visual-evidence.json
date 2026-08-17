@@ -1,0 +1,50 @@
+{
+  "route": "/apps/blog/manage-blog",
+  "baseUrl": "http://127.0.0.1:5173",
+  "method": "isolated Chrome via Playwright fallback",
+  "preferredConnector": {
+    "status": "unavailable",
+    "failure": "runtime starts, but agent.browsers.list() returns no registered browser instances"
+  },
+  "screenshots": [
+    {
+      "file": "../screenshots/dashboard-desktop.png",
+      "route": "/",
+      "viewport": "1440x900",
+      "status": "passed"
+    },
+    {
+      "file": "../screenshots/blog-list-desktop.png",
+      "route": "/apps/blog/post",
+      "viewport": "1440x900",
+      "status": "passed"
+    },
+    {
+      "file": "../screenshots/manage-blog-desktop.png",
+      "viewport": "1440x900",
+      "status": "passed"
+    },
+    {
+      "file": "../screenshots/manage-blog-mobile.png",
+      "viewport": "390x844",
+      "status": "passed"
+    },
+    {
+      "file": "../screenshots/manage-blog-mobile-latest.png",
+      "route": "/apps/blog/manage-blog",
+      "viewport": "390x844",
+      "status": "passed"
+    }
+  ],
+  "checks": {
+    "http": "passed",
+    "desktopRender": "passed",
+    "mobileRender": "passed",
+    "horizontalOverflow": "not detected",
+    "primaryContent": "passed",
+    "nestedButtonWarning": "resolved",
+    "consoleErrorsAfterFix": "none",
+    "searchInteraction": "passed",
+    "representativeRoutes": "passed"
+  }
+}

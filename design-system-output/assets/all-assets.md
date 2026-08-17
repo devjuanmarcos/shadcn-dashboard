@@ -1,0 +1,199 @@
+# Inventário integral de assets
+
+Gerado a partir do estado atual do código. Total: 192 arquivos. Todos entram no pacote de referência; a classificação de uso está em `validation/coverage-audit.md`.
+
+| Arquivo | Categoria |
+|---|---|
+| `public/fonts/geist-mono/GeistMono-Variable.woff2` | font |
+| `public/fonts/geist-sans/Geist-Variable.woff2` | font |
+| `src/assets/images/backgrounds/404.svg` | visual/content/review |
+| `src/assets/images/backgrounds/analytic-user.png` | visual/content/review |
+| `src/assets/images/backgrounds/analytic-user.svg` | visual/content/review |
+| `src/assets/images/backgrounds/analytic-user-dark.svg` | visual/content/review |
+| `src/assets/images/backgrounds/bronze.png` | visual/content/review |
+| `src/assets/images/backgrounds/chat-ai-logo.png` | visual/content/review |
+| `src/assets/images/backgrounds/ecom-dash.webp` | visual/content/review |
+| `src/assets/images/backgrounds/emailSv.png` | visual/content/review |
+| `src/assets/images/backgrounds/empty-shopping-cart.svg` | visual/content/review |
+| `src/assets/images/backgrounds/errorimg.svg` | visual/content/review |
+| `src/assets/images/backgrounds/gold.png` | visual/content/review |
+| `src/assets/images/backgrounds/kanban-img-1.jpg` | visual/content/review |
+| `src/assets/images/backgrounds/kanban-img-2.jpg` | visual/content/review |
+| `src/assets/images/backgrounds/kanban-img-3.jpg` | visual/content/review |
+| `src/assets/images/backgrounds/kanban-img-4.jpg` | visual/content/review |
+| `src/assets/images/backgrounds/laptop-desk.jpg` | visual/content/review |
+| `src/assets/images/backgrounds/line-bg.svg` | visual/content/review |
+| `src/assets/images/backgrounds/line-bg-2.svg` | visual/content/review |
+| `src/assets/images/backgrounds/login-bg.png` | visual/content/review |
+| `src/assets/images/backgrounds/login-security.svg` | visual/content/review |
+| `src/assets/images/backgrounds/maintenance.svg` | visual/content/review |
+| `src/assets/images/backgrounds/payment.svg` | visual/content/review |
+| `src/assets/images/backgrounds/profilebg.png` | visual/content/review |
+| `src/assets/images/backgrounds/shop-product.png` | visual/content/review |
+| `src/assets/images/backgrounds/shop-product.webp` | visual/content/review |
+| `src/assets/images/backgrounds/sidebarbuynow.svg` | visual/content/review |
+| `src/assets/images/backgrounds/silver.png` | visual/content/review |
+| `src/assets/images/backgrounds/teamwork.png` | visual/content/review |
+| `src/assets/images/backgrounds/website-under-construction.svg` | visual/content/review |
+| `src/assets/images/backgrounds/welcome-bg.svg` | visual/content/review |
+| `src/assets/images/blog/blog-img1.png` | visual/content/review |
+| `src/assets/images/blog/blog-img10.jpg` | visual/content/review |
+| `src/assets/images/blog/blog-img11.jpg` | visual/content/review |
+| `src/assets/images/blog/blog-img12.png` | visual/content/review |
+| `src/assets/images/blog/blog-img2.png` | visual/content/review |
+| `src/assets/images/blog/blog-img3.png` | visual/content/review |
+| `src/assets/images/blog/blog-img4.png` | visual/content/review |
+| `src/assets/images/blog/blog-img5.png` | visual/content/review |
+| `src/assets/images/blog/blog-img6.png` | visual/content/review |
+| `src/assets/images/blog/blog-img7.png` | visual/content/review |
+| `src/assets/images/blog/blog-img8.png` | visual/content/review |
+| `src/assets/images/blog/blog-img9.png` | visual/content/review |
+| `src/assets/images/chat/icon-adobe.svg` | visual/content/review |
+| `src/assets/images/chat/icon-chrome.svg` | visual/content/review |
+| `src/assets/images/chat/icon-figma.svg` | visual/content/review |
+| `src/assets/images/chat/icon-javascript.svg` | visual/content/review |
+| `src/assets/images/chat/icon-zip-folder.svg` | visual/content/review |
+| `src/assets/images/flag/icon-flag-cn.svg` | visual/content/review |
+| `src/assets/images/flag/icon-flag-en.svg` | visual/content/review |
+| `src/assets/images/flag/icon-flag-fr.svg` | visual/content/review |
+| `src/assets/images/flag/icon-flag-in.svg` | visual/content/review |
+| `src/assets/images/flag/icon-flag-sa.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/background/app-widget.png` | visual/content/review |
+| `src/assets/images/frontend-pages/background/contact-icon.png` | visual/content/review |
+| `src/assets/images/frontend-pages/background/defend-your-focus.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/background/design-collections.png` | visual/content/review |
+| `src/assets/images/frontend-pages/background/fp-laptop.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/background/left-ellipse.png` | visual/content/review |
+| `src/assets/images/frontend-pages/background/left-ellipse.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/background/right-ellipse.png` | visual/content/review |
+| `src/assets/images/frontend-pages/background/transparent-elilpse.png` | visual/content/review |
+| `src/assets/images/frontend-pages/demos/main1.png` | visual/content/review |
+| `src/assets/images/frontend-pages/hero-section/dark-hero-slider-image-1.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/hero-section/dark-hero-slider-image-2.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/hero-section/dark-hero-slider-image-3.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/hero-section/hero-slider-image-1.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/hero-section/hero-slider-image-2.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/hero-section/hero-slider-image-3.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/leaders/leader1.jpg` | visual/content/review |
+| `src/assets/images/frontend-pages/leaders/leader2.jpg` | visual/content/review |
+| `src/assets/images/frontend-pages/leaders/leader3.jpg` | visual/content/review |
+| `src/assets/images/frontend-pages/leaders/leader4.jpg` | visual/content/review |
+| `src/assets/images/frontend-pages/payments/american-exp.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/payments/dinners-clb.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/payments/discover.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/payments/jcb.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/payments/maesro.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/payments/master.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/payments/paypal.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/payments/visa.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/svgs/download-icon.svg` | icon/UI or demo |
+| `src/assets/images/frontend-pages/svgs/facebook.svg` | icon/UI or demo |
+| `src/assets/images/frontend-pages/svgs/instagram.svg` | icon/UI or demo |
+| `src/assets/images/frontend-pages/svgs/twitter.svg` | icon/UI or demo |
+| `src/assets/images/frontend-pages/technology/Categories=Nextjs.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/technology/Categories=React.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/technology/Categories=Tailwind.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/technology/flowbite.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/technology/headless-ui-seeklogo.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/technology/shadcn-icon.svg` | visual/content/review |
+| `src/assets/images/frontend-pages/technology/Typescript.svg` | visual/content/review |
+| `src/assets/images/image-ai/flower1.jpg` | visual/content/review |
+| `src/assets/images/image-ai/flower2.jpg` | visual/content/review |
+| `src/assets/images/image-ai/flower3.jpg` | visual/content/review |
+| `src/assets/images/image-ai/flower4.jpg` | visual/content/review |
+| `src/assets/images/image-ai/humming-bird.webp` | visual/content/review |
+| `src/assets/images/image-ai/leptop1.jpg` | visual/content/review |
+| `src/assets/images/image-ai/leptop2.jpg` | visual/content/review |
+| `src/assets/images/image-ai/leptop3.jpg` | visual/content/review |
+| `src/assets/images/image-ai/leptop4.jpg` | visual/content/review |
+| `src/assets/images/image-ai/masonry/masonry-1.webp` | visual/content/review |
+| `src/assets/images/image-ai/masonry/masonry-10.webp` | visual/content/review |
+| `src/assets/images/image-ai/masonry/masonry-11.jpg` | visual/content/review |
+| `src/assets/images/image-ai/masonry/masonry-12.jpg` | visual/content/review |
+| `src/assets/images/image-ai/masonry/masonry-2.jpg` | visual/content/review |
+| `src/assets/images/image-ai/masonry/masonry-3.jpg` | visual/content/review |
+| `src/assets/images/image-ai/masonry/masonry-4.webp` | visual/content/review |
+| `src/assets/images/image-ai/masonry/masonry-5.jpg` | visual/content/review |
+| `src/assets/images/image-ai/masonry/masonry-6.jpg` | visual/content/review |
+| `src/assets/images/image-ai/masonry/masonry-7.jpg` | visual/content/review |
+| `src/assets/images/image-ai/masonry/masonry-8.jpg` | visual/content/review |
+| `src/assets/images/image-ai/masonry/masonry-9.jpg` | visual/content/review |
+| `src/assets/images/image-ai/spaceship1.jpg` | visual/content/review |
+| `src/assets/images/image-ai/spaceship2.jpg` | visual/content/review |
+| `src/assets/images/image-ai/spaceship3.jpg` | visual/content/review |
+| `src/assets/images/image-ai/spaceship4.jpg` | visual/content/review |
+| `src/assets/images/inetegrationpage/Gmail.svg` | visual/content/review |
+| `src/assets/images/inetegrationpage/Google Meet.svg` | visual/content/review |
+| `src/assets/images/inetegrationpage/Jira.svg` | visual/content/review |
+| `src/assets/images/inetegrationpage/Linear.svg` | visual/content/review |
+| `src/assets/images/inetegrationpage/Loom.svg` | visual/content/review |
+| `src/assets/images/inetegrationpage/Mailchimp.svg` | visual/content/review |
+| `src/assets/images/inetegrationpage/Mailchimpdark.svg` | visual/content/review |
+| `src/assets/images/inetegrationpage/Notion.svg` | visual/content/review |
+| `src/assets/images/inetegrationpage/Trello.svg` | visual/content/review |
+| `src/assets/images/inetegrationpage/Zoom.svg` | visual/content/review |
+| `src/assets/images/logos/darklogo.svg` | brand/UI |
+| `src/assets/images/logos/logoicon.svg` | brand/UI |
+| `src/assets/images/logos/logoicon-dark.svg` | brand/UI |
+| `src/assets/images/logos/whitelogo.svg` | brand/UI |
+| `src/assets/images/products/advance-macbook.jpg` | visual/content/review |
+| `src/assets/images/products/advance-macbook.png` | visual/content/review |
+| `src/assets/images/products/beauty-product.png` | visual/content/review |
+| `src/assets/images/products/boat-headphone.png` | visual/content/review |
+| `src/assets/images/products/empty-shopping-bag.gif` | visual/content/review |
+| `src/assets/images/products/latest/bluetooth.webp` | visual/content/review |
+| `src/assets/images/products/latest/ergonomic.webp` | visual/content/review |
+| `src/assets/images/products/latest/smartHome.webp` | visual/content/review |
+| `src/assets/images/products/latest/wirelessPad.webp` | visual/content/review |
+| `src/assets/images/products/little-angel-toy.png` | visual/content/review |
+| `src/assets/images/products/new-book.png` | visual/content/review |
+| `src/assets/images/products/new-games.png` | visual/content/review |
+| `src/assets/images/products/payment.svg` | visual/content/review |
+| `src/assets/images/products/payment-complete.jpg` | visual/content/review |
+| `src/assets/images/products/product-1.jpg` | visual/content/review |
+| `src/assets/images/products/product-2.jpg` | visual/content/review |
+| `src/assets/images/products/product-3.jpg` | visual/content/review |
+| `src/assets/images/products/product-4.jpg` | visual/content/review |
+| `src/assets/images/products/recent-sales/artisan.webp` | visual/content/review |
+| `src/assets/images/products/recent-sales/luxesoft.webp` | visual/content/review |
+| `src/assets/images/products/recent-sales/minimalist.webp` | visual/content/review |
+| `src/assets/images/products/recent-sales/solardesk.webp` | visual/content/review |
+| `src/assets/images/products/recent-sales/wireless.webp` | visual/content/review |
+| `src/assets/images/products/s1.jpg` | visual/content/review |
+| `src/assets/images/products/s10.jpg` | visual/content/review |
+| `src/assets/images/products/s11.jpg` | visual/content/review |
+| `src/assets/images/products/s12.jpg` | visual/content/review |
+| `src/assets/images/products/s2.jpg` | visual/content/review |
+| `src/assets/images/products/s3.jpg` | visual/content/review |
+| `src/assets/images/products/s4.jpg` | visual/content/review |
+| `src/assets/images/products/s6.jpg` | visual/content/review |
+| `src/assets/images/products/s7.jpg` | visual/content/review |
+| `src/assets/images/products/s8.jpg` | visual/content/review |
+| `src/assets/images/products/s9.jpg` | visual/content/review |
+| `src/assets/images/products/shoes.png` | visual/content/review |
+| `src/assets/images/products/short-sweet-purse.png` | visual/content/review |
+| `src/assets/images/products/super-games.png` | visual/content/review |
+| `src/assets/images/products/teddybear.png` | visual/content/review |
+| `src/assets/images/products/toy-dino.png` | visual/content/review |
+| `src/assets/images/products/woman-dress.png` | visual/content/review |
+| `src/assets/images/profile/avtar.webp` | visual/content/review |
+| `src/assets/images/profile/user-1.png` | visual/content/review |
+| `src/assets/images/profile/user-10.png` | visual/content/review |
+| `src/assets/images/profile/user-2.png` | visual/content/review |
+| `src/assets/images/profile/user-3.png` | visual/content/review |
+| `src/assets/images/profile/user-4.png` | visual/content/review |
+| `src/assets/images/profile/user-5.png` | visual/content/review |
+| `src/assets/images/profile/user-6.png` | visual/content/review |
+| `src/assets/images/profile/user-7.png` | visual/content/review |
+| `src/assets/images/profile/user-8.png` | visual/content/review |
+| `src/assets/images/profile/user-9.png` | visual/content/review |
+| `src/assets/images/svgs/github-icon.svg` | icon/UI or demo |
+| `src/assets/images/svgs/github-icon-white.svg` | icon/UI or demo |
+| `src/assets/images/svgs/google-icon.svg` | icon/UI or demo |
+| `src/assets/images/svgs/icon-briefcase.svg` | icon/UI or demo |
+| `src/assets/images/svgs/icon-favorites.svg` | icon/UI or demo |
+| `src/assets/images/svgs/icon-speech-bubble.svg` | icon/UI or demo |
+| `src/assets/images/svgs/mastercard.svg` | icon/UI or demo |
+| `src/assets/images/svgs/no-data.webp` | icon/UI or demo |
+| `src/assets/images/svgs/paypal.svg` | icon/UI or demo |
+

@@ -1,0 +1,94 @@
+{
+  "sourcePath": "D:\\DEVJUANMARCOS\\PROJETOS\\TEMPLATES\\shadcndashboard",
+  "collectedAt": "2026-08-15",
+  "sourceCommit": "89ef030",
+  "workingTree": "clean before documentation output",
+  "framework": "Vite 8 + React 19 + TypeScript",
+  "packageManager": "npm",
+  "runtimeCommand": "npm run dev -- --host 127.0.0.1",
+  "runtimeUrl": "http://127.0.0.1:5173",
+  "httpRoutesVerified": [
+    "/",
+    "/apps/blog/manage-blog"
+  ],
+  "sourceFileCount": 374,
+  "componentFileCounts": {
+    "ui": 55,
+    "animatedComponents": 4,
+    "layouts": 21,
+    "views": 26,
+    "context": 4,
+    "api": 6
+  },
+  "designSystemCoverage": {
+    "typescriptAndTsxFiles": 175,
+    "cssFiles": 5,
+    "visualAndFontAssets": 192,
+    "literalSourceFileInventory": "validation/all-source-files.md",
+    "systemVisualFiles": [
+      "src/css/globals.css",
+      "src/css/pages/app.css",
+      "src/css/styles/style-lyra.css",
+      "src/components/apps/blog/editor/Tiptap.css",
+      "src/views/spinner/spinner.css",
+      "public/fonts/geist-sans/Geist-Variable.woff2",
+      "public/fonts/geist-mono/GeistMono-Variable.woff2",
+      "components.json",
+      "postcss.config.js",
+      "vite.config.ts",
+      "index.html"
+    ],
+    "componentInventory": "components/component-inventory.md",
+    "coverageAudit": "validation/coverage-audit.md",
+    "nativeDesignSystemContract": "NATIVE-DESIGN-SYSTEM-CONTRACT.md",
+    "allVisualAssetsInventory": "assets/all-assets.md",
+    "assetSummary": "assets/inventory.md",
+    "sourceDesignGlobs": [
+      "src/components/**/*.tsx",
+      "src/components/**/*.ts",
+      "src/layouts/**/*.tsx",
+      "src/layouts/**/*.ts",
+      "src/views/**/*.tsx",
+      "src/views/**/*.ts",
+      "src/css/**/*.css",
+      "src/assets/**/*.{svg,png,jpg,jpeg,webp,gif}",
+      "public/fonts/**/*.{woff,woff2,ttf,otf}",
+      "src/App.tsx",
+      "src/main.tsx",
+      "src/routes/Router.tsx",
+      "src/context/**/*.tsx",
+      "src/hooks/**/*.ts",
+      "src/lib/**/*.ts",
+      "src/types/**/*.ts"
+    ]
+  },
+  "excludedPaths": [
+    "node_modules/",
+    "dist/",
+    ".env*",
+    ".git/"
+  ],
+  "visualEvidence": {
+    "status": "fallback-validated",
+    "method": "isolated Chrome via Playwright fallback",
+    "routes": [
+      "/apps/blog/manage-blog"
+    ],
+    "screenshots": [
+      "screenshots/manage-blog-desktop.png",
+      "screenshots/manage-blog-mobile.png"
+    ],
+    "checks": [
+      "desktop render completed",
+      "mobile render completed",
+      "no horizontal document overflow detected at tested viewports",
+      "page title and primary table content rendered"
+    ],
+    "connectorNote": "The kernel-assets failure was corrected. The preferred in-app browser runtime now starts, but the host currently exposes no registered browser instance, so isolated Chrome evidence remains the available visual evidence."
+  },
+  "confidence": {
+    "staticSource": "high",
+    "runtimeHttp": "medium",
+    "visualRendered": "medium"
+  }
+}

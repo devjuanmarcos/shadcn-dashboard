@@ -1,0 +1,62 @@
+{
+  "source": "D:\\DEVJUANMARCOS\\PROJETOS\\TEMPLATES\\shadcndashboard",
+  "status": "needs_revision",
+  "nativeClaudeDesign": {
+    "designSystemId": "792104b8-4262-4611-9351-8ef5a0fc1374",
+    "designSystemName": "Shadcn Dashboard Design System",
+    "designSystemUrl": "https://claude.ai/design/p/792104b8-4262-4611-9351-8ef5a0fc1374",
+    "projectId": "792104b8-4262-4611-9351-8ef5a0fc1374",
+    "projectType": "PROJECT_TYPE_DESIGN_SYSTEM",
+    "projectUrl": "https://claude.ai/design/p/792104b8-4262-4611-9351-8ef5a0fc1374",
+    "previewUrl": null,
+    "referenceDesignSystemId": null
+  },
+  "reason": "The native global Claude Design System was created through Design systems > Create design system > Create here and independently verified as PROJECT_TYPE_DESIGN_SYSTEM. It is visible in the Design systems list. The generated system is needs_revision because the setup received the complete harvest documentation and screenshots, but not the original source folder or all 192 binary assets/fonts.",
+  "scopeCorrection": "The earlier Shadcn projects are discarded prototypes. The final target is the reusable account/team-level Design System 792104b8-4262-4611-9351-8ef5a0fc1374, followed by a separate consumer project. Pixel-perfect source typography is intentional, including text-xs/text-sm and explicit px overrides.",
+  "externalBlocker": {
+    "service": "Claude Code / Claude Design MCP",
+    "message": "The initial global DS generation completed its native build, but source-code and binary-asset completeness still requires a follow-up update. The remediation attempt was blocked by the Claude account monthly spend limit (HTTP 429) and the web UI reported another tab working; native UpdateProjectData also returned HTTP 409. No approval was claimed.",
+    "blockedAt": "complete source/assets resync and consumer-project validation"
+  },
+  "remediationAttempt": {
+    "target": "update existing native Design System in place",
+    "packagePrepared": "claude-resync-package-v1",
+    "packageSourceFileCount": 370,
+    "attemptedAt": "2026-08-16",
+    "result": "partially_written_then_blocked",
+    "nativePartialIngestion": {
+      "projectId": "792104b8-4262-4611-9351-8ef5a0fc1374",
+      "destination": "uploads/source/src/components/components/ui",
+      "sourceComponentFilesWritten": 26,
+      "sourceComponentFilesTotal": 55,
+      "confirmedFamilies": [
+        "AlertDialog",
+        "Chart",
+        "Combobox",
+        "Direction",
+        "Pagination"
+      ],
+      "remainingSourceComponentFiles": 29,
+      "dsFolderPresent": false,
+      "fontsAndFullAssetSetValidated": false
+    },
+    "evidence": [
+      "claude-pessoal --print returned HTTP 429 monthly spend limit during subsequent source batch",
+      "Claude Design UI Resume revealed Spend limit reached",
+      "native read-only inspection confirmed 26 source component files under uploads/source",
+      "Claude Design UI console previously recorded UpdateProjectData HTTP 409",
+      "codebase attach modal accepted neither directory upload nor individual-file drop"
+    ],
+    "resumeRequirement": "Raise the Claude monthly spend limit or upgrade the Claude plan, then resume the interrupted native request in the open Claude Design tab before continuing the remaining 29 source files, fonts/assets, ds/ generation, UI kits, and preview validation."
+  },
+  "evidence": [
+    "source-manifest.json",
+    "design-system-report.md",
+    "claude-design-prompt.md",
+    "NATIVE-DESIGN-SYSTEM-CONTRACT.md",
+    "components/component-inventory.md",
+    "validation/runtime.md",
+    "validation/visual-evidence.json",
+    "screenshots/manage-blog-final.png"
+  ]
+}
