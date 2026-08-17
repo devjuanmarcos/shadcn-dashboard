@@ -3,14 +3,22 @@
 import { PreviewCard as PreviewCardPrimitive } from "@base-ui/react/preview-card"
 
 import { cn } from "@/lib/utils"
+import { resolveTriggerRender } from '@/lib/trigger-utils'
 
 function HoverCard({ ...props }: PreviewCardPrimitive.Root.Props) {
   return <PreviewCardPrimitive.Root data-slot="hover-card" {...props} />
 }
 
-function HoverCardTrigger({ ...props }: PreviewCardPrimitive.Trigger.Props) {
+function HoverCardTrigger({ children, render, ...props }: PreviewCardPrimitive.Trigger.Props) {
+  const resolved = resolveTriggerRender(children, render)
   return (
-    <PreviewCardPrimitive.Trigger data-slot="hover-card-trigger" {...props} />
+    <PreviewCardPrimitive.Trigger
+      data-slot="hover-card-trigger"
+      render={resolved.render}
+      {...props}
+    >
+      {resolved.children}
+    </PreviewCardPrimitive.Trigger>
   )
 }
 

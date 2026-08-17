@@ -28,3 +28,17 @@ Thumbs.db
 
 # Vite
 .vite/
+
+# Playwright
+.playwright-cli/
+test-results/
+playwright-report/
+blob-report/
+
+# Local harvest scratch
+out-examples/
+out-index.md
+out-input.md
+out-tokens.json
+out-ui.md
+out-visualization.md

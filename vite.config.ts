@@ -13,10 +13,14 @@ const __dirname = dirname(__filename);
 // https://vitejs.dev/config/
 export default defineConfig({
     resolve: {
-        alias: {
-            src: resolve(__dirname, 'src'),
-            '@': resolve(__dirname, 'src'),
-        },
+        alias: [
+            {
+                find: '@/components/shadcn-dashboard',
+                replacement: resolve(__dirname, 'src/components/shadcn-dashboard-library/variants'),
+            },
+            { find: '@', replacement: resolve(__dirname, 'src') },
+            { find: 'src', replacement: resolve(__dirname, 'src') },
+        ],
     },
     optimizeDeps: {
         esbuildOptions: {

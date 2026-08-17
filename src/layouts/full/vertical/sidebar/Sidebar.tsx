@@ -1,4 +1,5 @@
 import React from 'react';
+import { useLocation } from 'react-router';
 import NavCollapse from './nav-collapse';
 import SimpleBar from 'simplebar-react';
 import FullLogo from '../../shared/logo/FullLogo';
@@ -13,11 +14,11 @@ import {
 import { NavSecondary } from './NavSecondary';
 import { NavUser } from './NavUser';
 import { Badge } from 'src/components/ui/badge';
-import sidebaritems from './sidebaritems';
+import sidebaritems, { analyticsSidebarContent } from './sidebaritems';
 
 const SidebarLayout = ({ ...props }: React.ComponentProps<typeof Sidebar>) => {
-
-
+  const { pathname } = useLocation();
+  const menu = pathname === '/2' || pathname === '/dashboards/ecommerce' ? analyticsSidebarContent : sidebaritems;
 
   return (
      <Sidebar
@@ -36,7 +37,7 @@ const SidebarLayout = ({ ...props }: React.ComponentProps<typeof Sidebar>) => {
                 <SimpleBar style={{ height: "100%" }} >
                     <SidebarGroup className="flex items-center justify-center group-data-[state=collapsed]:px-2 px-3 py-4">
                         <div className="px-0 group-data-[state=collapsed]:px-0 w-full flex flex-col gap-4">
-                            <NavCollapse menu={sidebaritems} className="text-sm" />
+                            <NavCollapse menu={menu} className="text-sm" />
                         </div>
                     </SidebarGroup>
                 </SimpleBar>

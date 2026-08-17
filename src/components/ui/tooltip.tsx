@@ -3,6 +3,7 @@
 import { Tooltip as TooltipPrimitive } from "@base-ui/react/tooltip"
 
 import { cn } from "@/lib/utils"
+import { resolveTriggerRender } from '@/lib/trigger-utils'
 
 function TooltipProvider({
   delay = 0,
@@ -21,8 +22,17 @@ function Tooltip({ ...props }: TooltipPrimitive.Root.Props) {
   return <TooltipPrimitive.Root data-slot="tooltip" {...props} />
 }
 
-function TooltipTrigger({ ...props }: TooltipPrimitive.Trigger.Props) {
-  return <TooltipPrimitive.Trigger data-slot="tooltip-trigger" {...props} />
+function TooltipTrigger({ children, render, ...props }: TooltipPrimitive.Trigger.Props) {
+  const resolved = resolveTriggerRender(children, render)
+  return (
+    <TooltipPrimitive.Trigger
+      data-slot="tooltip-trigger"
+      render={resolved.render}
+      {...props}
+    >
+      {resolved.children}
+    </TooltipPrimitive.Trigger>
+  )
 }
 
 function TooltipContent({

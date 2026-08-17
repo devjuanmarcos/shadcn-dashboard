@@ -12,6 +12,9 @@ const BlankLayout = Loadable(lazy(() => import('../layouts/blank/BlankLayout')))
 // dashboards
 
 const ModernDashboard = Loadable(lazy(() => import('../views/dashboards/modern')));
+const AnalyticsDashboard = Loadable(lazy(() => import('../components/dashboards/analytics/analytics-dashboard')));
+const EcommerceDashboard = Loadable(lazy(() => import('../components/dashboards/ecommerce/ecommerce-dashboard')));
+const ComponentLibrary = Loadable(lazy(() => import('../views/component-library')));
 
 const Error = Loadable(lazy(() => import('../views/auth/error')));
 
@@ -53,6 +56,10 @@ const Router = [
     element: <FullLayout />,
     children: [
       { path: '/', element: <ModernDashboard /> },
+
+      { path: '/2', element: <AnalyticsDashboard /> },
+      { path: '/dashboards/ecommerce', element: <EcommerceDashboard /> },
+      { path: '/component-library', element: <ComponentLibrary /> },
 
       { path: '/dashboards/modern', element: <ModernDashboard /> },
 

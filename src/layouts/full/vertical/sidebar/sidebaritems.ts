@@ -77,6 +77,35 @@ import {
   HeartPulse
 } from "lucide-react"
 
+export const analyticsSidebarContent: MenuItem[] = [
+  {
+    heading: "Dashboard",
+    items: [
+      { id: uniqueId(), name: "Analytics", icon: ChartBar, url: "/2" },
+      { id: uniqueId(), name: "eCommerce", icon: ShoppingCart, url: "/dashboards/ecommerce" },
+      { id: uniqueId(), name: "Modern", icon: House, url: "/" },
+      { id: uniqueId(), name: "SaaS + AI Dashboard", icon: Sparkles, url: "/dashboards/saas-ai" },
+      { id: uniqueId(), name: "School Management", icon: GraduationCap, url: "/dashboards/school" },
+      { id: uniqueId(), name: "Health Management", icon: HeartPulse, url: "/dashboards/health" },
+    ],
+  },
+  {
+    heading: "Apps",
+    items: [
+      { id: uniqueId(), name: "AI", icon: Sparkles, url: "/apps/ai" },
+      { id: uniqueId(), name: "Calendar", icon: Calendar, url: "/apps/calendar" },
+      { id: uniqueId(), name: "Chats", icon: MessageCircle, url: "/apps/chats" },
+      { id: uniqueId(), name: "Email", icon: Mail, url: "/apps/email" },
+      { id: uniqueId(), name: "Notes", icon: NotebookText, url: "/apps/notes" },
+      { id: uniqueId(), name: "Contacts", icon: Contact, url: "/apps/contacts" },
+      { id: uniqueId(), name: "Invoice", icon: Receipt, url: "/apps/invoice" },
+      { id: uniqueId(), name: "User Profile", icon: CircleUserRound, url: "/pages/user-profile" },
+      { id: uniqueId(), name: "Blogs", icon: NotebookText, url: "/apps/blog" },
+      { id: uniqueId(), name: "Ecommerce", icon: ShoppingBag, url: "/apps/ecommerce" },
+    ],
+  },
+];
+
 const SidebarContent: MenuItem[] = [
   {
     heading: "Dashboard",
@@ -169,6 +198,11 @@ const SidebarContent: MenuItem[] = [
         id: uniqueId(),
         icon: Component,
         items: [
+          {
+            id: uniqueId(),
+            name: "Component Library",
+            url: "/component-library",
+          },
 
           {
             id: uniqueId(),

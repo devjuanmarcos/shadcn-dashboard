@@ -206,29 +206,33 @@ const ManageBlogTable = () => {
           <div className="flex items-center gap-3">
             <TooltipProvider>
               <Tooltip>
-                <TooltipTrigger>
-                  <Button
-                    onClick={handleEdit}
-                    size={"sm"}
-                    variant={"outline"}
-                    className={"h-8! w-8! rounded-md! hover:bg-primary/5 bg-background"}
-                  >
-                    <Pen size={18} />
-                  </Button>
-                </TooltipTrigger>
+                <TooltipTrigger
+                  render={
+                    <Button
+                      onClick={handleEdit}
+                      size={"sm"}
+                      variant={"outline"}
+                      className={"h-8! w-8! rounded-md! hover:bg-primary/5 bg-background"}
+                    >
+                      <Pen size={18} />
+                    </Button>
+                  }
+                />
                 <TooltipContent>Edit Blog</TooltipContent>
               </Tooltip>
               <Tooltip>
-                <TooltipTrigger>
-                  <Button
-                    size={"sm"}
-                    onClick={handleRowDelete}
-                    variant={"outline"}
-                    className={"h-8! w-8! rounded-md! text-destructive! bg-background hover:bg-destructive/5"}
-                  >
-                    <Trash2 size={18} />
-                  </Button>
-                </TooltipTrigger>
+                <TooltipTrigger
+                  render={
+                    <Button
+                      size={"sm"}
+                      onClick={handleRowDelete}
+                      variant={"outline"}
+                      className={"h-8! w-8! rounded-md! text-destructive! bg-background hover:bg-destructive/5"}
+                    >
+                      <Trash2 size={18} />
+                    </Button>
+                  }
+                />
                 <TooltipContent>Delete Blog</TooltipContent>
               </Tooltip>
             </TooltipProvider>
@@ -296,18 +300,17 @@ const ManageBlogTable = () => {
             {!showSearch ? (
               <TooltipProvider>
                 <Tooltip>
-                  <TooltipTrigger>
-                    <Button
-                      size={"sm"}
-                      onClick={() => setShowSearch(true)}
-                      variant={"ghost"}
-                    >
-
-                      <SearchIcon size={16}
-
-                      />
-                    </Button>
-                  </TooltipTrigger>
+                  <TooltipTrigger
+                    render={
+                      <Button
+                        size={"sm"}
+                        onClick={() => setShowSearch(true)}
+                        variant={"ghost"}
+                      >
+                        <SearchIcon size={16} />
+                      </Button>
+                    }
+                  />
                   <TooltipContent>Search</TooltipContent>
                 </Tooltip>
               </TooltipProvider>
